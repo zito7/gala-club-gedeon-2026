@@ -101,9 +101,9 @@ header .theme{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;f
    Chaque table : numéro (n), places (p), et les familles assises :
    ["Nom de famille", ["Prénom", "Prénom", ...]]                          */
 const TABLES = [
-  {n:"Direction",p:8,x:140,y:366, familles:[["Eugene", ["Anne-Merline"]], ["Michel", ["Gabrielle"]], ["Duperier", ["Michaelle"]], ["Sandaire", ["Bedgyne"]]]},
-  {n:"Aventuriers",p:10,x:222,y:380, familles:[["Adam", ["Michael"]], ["Avena", ["Adelina Elizabeth"]], ["Halika", ["Jade"]], ["Hedenh", ["Jeremiah"]], ["Kadima", ["Khonor"]], ["Milorme", ["Mischaelle"]], ["Pierre Louis", ["Joy Hadriel"]], ["Zamor", ["Arthur"]], ["Ch.T", ["Bachir"]], ["Jean Baptiste Lyssaint", ["Treecy"]]]},
-  {n:"Explorateurs",p:10,x:312,y:384, familles:[["Camille", ["Giovanni"]]]},
+  {n:"29",lbl:"Direction",p:8,x:140,y:366, familles:[["Eugene", ["Anne-Merline"]], ["Michel", ["Gabrielle"]], ["Duperier", ["Michaelle"]], ["Sandaire", ["Bedgyne"]]]},
+  {n:"27",lbl:"Aventuriers",p:10,x:222,y:380, familles:[["Adam", ["Michael"]], ["Avena", ["Adelina Elizabeth"]], ["Halika", ["Jade"]], ["Hedenh", ["Jeremiah"]], ["Kadima", ["Khonor"]], ["Milorme", ["Mischaelle"]], ["Pierre Louis", ["Joy Hadriel"]], ["Zamor", ["Arthur"]], ["Ch.T", ["Bachir"]], ["Jean Baptiste Lyssaint", ["Treecy"]]]},
+  {n:"28",lbl:"Explorateurs",p:10,x:312,y:384, familles:[["Camille", ["Giovanni"]]]},
   {n:"1",p:8,x:130,y:268, familles:[["Calixte", ["Gary", "Sarah", "Abigael", "Olga", "Ganael Jean", "Dylan", "May", "Ethan (bébé)"]], ["Gerlande", ["Gerlande"]]]},
   {n:"2",p:8,x:208,y:276, familles:[["Antoine", ["Dalin", "Dieufonique", "Djefnelson", "Davins", "Miguel Jeffnico", "Davinson (bébé)"]], ["Abelard", ["Anderson", "Christopher-Shawn", "Mikaëla", "Eva-Thalia (bébé)"]]]},
   {n:"3",p:8,x:322,y:286, familles:[["Jean", ["Guinsbertt", "Jonel", "Marky Freud", "Rose Mikelina", "Anne-Merline", "Gabriella-Chloé Johlie (bébé)", "Hanne Marla Johlie (bébé)"]], ["Bienvenue", ["Aaliyah", "Elijah", "Amaya"]]]},
@@ -136,119 +136,124 @@ const A_PLACER = [["Ch.T", ["Emie (bébé)", "Eude (bébé)"]], ["Jean Baptiste 
 /* =================== À MODIFIER : programme =================== */
 const PROGRAMME = [
 {
-"h": "17 h 30",
+"h": "Accueil",
 "t": "Cocktail de bienvenue",
 "d": "Service de bouchées."
 },
 {
-"h": "Pendant le cocktail",
+"h": "Accueil",
 "t": "Photobooth",
 "d": "Venez prendre vos photos en famille."
 },
 {
-"h": "Vers 18 h 00",
+"h": "Accueil",
 "t": "Signal à l'animatrice pour commencer",
 "d": ""
 },
 {
-"h": "Vers 18 h 00",
+"h": "Accueil",
 "t": "Préparation des défilés",
 "d": "Les Aventuriers et les Explorateurs se mettent en place."
 },
 {
-"h": "18 h 00",
+"h": "1",
 "t": "Mot de bienvenue",
 "d": "Animatrice."
 },
 {
-"h": "18 h 05",
+"h": "2",
 "t": "Défilé des Aventuriers",
 "d": "Sur la musique « Say Yes »."
 },
 {
-"h": "18 h 15",
+"h": "3",
 "t": "Défilé des Explorateurs",
 "d": "Classes Ami, Compagnon et Éclaireur, sur la musique « Walking »."
 },
 {
-"h": "18 h 20",
+"h": "4",
 "t": "Défilé des Explorateurs",
 "d": "Classes Pionnier, Voyageur et Guide, sur la musique « Blessing, Blessing »."
 },
 {
-"h": "18 h 30",
+"h": "5",
 "t": "Hommage des directrices aux Aventuriers et aux Explorateurs",
-"d": "Suivi de la prière d'ouverture par frère Mario Darius."
+"d": "Suivi de la prière d'ouverture par Mario Darius."
 },
 {
-"h": "18 h 40",
+"h": "6",
 "t": "Louange",
-"d": "Keren, Audrey, Samantha, Samsara et Bedgine, accompagnées par Harton et sa troupe."
+"d": "Keren, Samsara et Bedgine, accompagnées par Harton."
 },
 {
-"h": "19 h 00",
-"t": "Danse : Dane & co",
+"h": "7",
+"t": "Danse de Dan",
 "d": "Chorégraphie."
 },
 {
-"h": "19 h 05",
+"h": "8",
 "t": "Piécette des Aventuriers",
 "d": "« Foi et exploits de la veuve »."
 },
 {
-"h": "19 h 15",
-"t": "Chant",
-"d": "Kerry-Ann : « L'Oiseau et l'Enfant »."
-},
-{
-"h": "19 h 20",
-"t": "Service du traiteur et repas",
-"d": ""
-},
-{
-"h": "20 h 20",
-"t": "Danse du groupe Granmoun an Aksyon",
-"d": "Musique : « The Power of Love ». Chorégraphe : Samsara Arboite."
-},
-{
-"h": "20 h 25",
+"h": "9",
 "t": "Chant",
 "d": "Noémie : « La croix seule me suffit »."
 },
 {
-"h": "20 h 30",
+"h": "10",
+"t": "Danse du groupe Granmoun an Aksyon",
+"d": "« Panama m tonbe ». Chorégraphe : Samsara Arboite."
+},
+{
+"h": "11",
+"t": "Chant",
+"d": "Kerry-Ann : « L'Oiseau et l'Enfant »."
+},
+{
+"h": "12",
+"t": "Premier service",
+"d": "Amuse-gueules (fruits, pâtés, etc.)."
+},
+{
+"h": "13",
+"t": "Chant",
+"d": "Orly et Mia : « Aimez-vous comme je vous ai aimés »."
+},
+{
+"h": "14",
 "t": "Piécette des Explorateurs",
 "d": "Classes Ami, Compagnon et Éclaireur : « Foi et exploits de la reine Esther »."
 },
 {
-"h": "20 h 40",
+"h": "15",
 "t": "Danse des jeunes",
 "d": "Chorégraphe : Keren."
 },
 {
-"h": "20 h 45",
+"h": "16",
 "t": "Piécette des Explorateurs",
 "d": "Classes Pionnier, Voyageur et Guide : « Foi et exploits de Moïse »."
 },
 {
-"h": "20 h 55",
+"h": "17",
 "t": "Remerciements",
 "d": "Les directrices."
 },
 {
-"h": "21 h 15",
+"h": "18",
 "t": "Prière finale",
 "d": ""
 },
 {
-"h": "21 h 20",
+"h": "19",
 "t": "Danse du groupe Granmoun an Aksyon",
-"d": "Musique : « A.K.i.k.O. ». Chorégraphe : Samsara Arboite."
+"d": "Sur la musique « Akaikoo ». Chorégraphe : Samsara Arboite."
 },
 {
-"h": "21 h 25",
+"h": "20",
 "t": "Musique et danse libre",
-"d": ""
+"d": "Place à la célébration !"
 }
 ];
 /* ============================================================== */
@@ -269,7 +274,7 @@ function sky(){
 sky(); addEventListener('resize', sky);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
-const tname = t => 'Table ' + t.n;
+const tname = t => 'Table ' + t.n + (t.lbl ? ' · ' + t.lbl : '');
 const clean = p => p.replace(' (bébé)','');
 
 $('#steps').innerHTML = PROGRAMME.map(p => `<li><time>${esc(p.h)}</time><h2>${esc(p.t)}</h2>${p.d?`<p>${esc(p.d)}</p>`:''}</li>`).join('');
@@ -349,8 +354,8 @@ else {
       c.position.set(Math.cos(a)*(rad+.38),0,Math.sin(a)*(rad+.38)); c.lookAt(0,0,0);
       g.add(c);
     }
-    const special = !/^\d+$/.test(t.n);
-    g.add(label(special ? t.n : String(t.n), 0, 1.9, 0, special ? 4 : 1.8, special ? '#0d1a2e' : '#0d1a2e', 'rgba(231,190,96,.96)'));
+    const special = !!t.lbl;
+    g.add(label(special ? t.n + ' · ' + t.lbl : String(t.n), 0, 1.9, 0, special ? 4 : 1.8, special ? '#0d1a2e' : '#0d1a2e', 'rgba(231,190,96,.96)'));
     g.traverse(m => { if (m.isMesh) m.userData.ti = i; });
     scene.add(g); meshes.push({g, top});
   });
