@@ -101,15 +101,15 @@ header .theme{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;f
    Chaque table : numéro (n), places (p), et les familles assises :
    ["Nom de famille", ["Prénom", "Prénom", ...]]                          */
 const TABLES = [
-  // Explorateurs (28, 3, 2, 1) et Aventuriers (27, 4), regroupés près de l'entrée
+  // Explorateurs (28, 3, 2, 1) et Aventuriers (27, 29), regroupés près de l'entrée
   {n:"28",lbl:"Explorateurs",p:10,x:312,y:384, familles:[["Camille", ["Giovanni"]], ["Calixte", ["Ganael Jean"]], ["Jean", ["Robsgui Yohan"]], ["Abelard", ["Christopher-Shawn"]], ["Sanon", ["Nathanael"]], ["Joseph", ["Kerri-Ann Tracey"]], ["Kadima", ["Khonor"]], ["Paul", ["Tyler Ducan"]], ["Antoine", ["Djefnelson"]], ["Delmas", ["Rosa-Kemaëlla"]]]},
   {n:"3",lbl:"Explorateurs",p:8,x:322,y:286, familles:[["Pierre", ["Paul Joshua"]], ["Adam", ["Michael"]], ["Bienvenue", ["Aaliyah"]], ["Poupas", ["Ludgyna"]], ["Francillon", ["Sanaika"]], ["Calixte", ["Sarah"]], ["Jean", ["Jean Carlos"]], ["Sajous", ["Keyleesha"]]]},
   {n:"2",lbl:"Explorateurs",p:8,x:208,y:276, familles:[["Bellamy", ["Kemuela Chanco"]], ["Sanon", ["Ruth Samy"]], ["Delmas", ["Kenghy-Michaël"]], ["Sylvestre", ["Keyhanna"]], ["Bien-Aimé", ["Lauryna"]], ["Narcisse", ["Keyla"]], ["Pierre Louis", ["Joy Hadriel"]], ["Chery", ["Keeyandra"]]]},
   {n:"1",lbl:"Explorateurs",p:8,x:130,y:268, familles:[["Braisier", ["Elmaëlle"]], ["Ilera", ["Kharl Ivan Christian"]], ["Pierre", ["Paul Nigerson"]], ["Poupas", ["Ludensky"]], ["Jean", ["Marky Freud"]], ["Narcisse", ["Maxime"]], ["Hérard", ["Christopher"]], ["Abelard", ["Mikaëla"]]]},
   {n:"27",lbl:"Aventuriers",p:10,x:222,y:380, familles:[["Geffrard", ["Alain Junior"]], ["Petit Homme", ["Smaïn Oliver"]], ["Milord", ["Zarah Tamayah"]], ["Antoine", ["Davins"]], ["Jean", ["Anna Marley Johlie"]], ["Decle", ["Ajaira Varly"]], ["Oscar Pierre", ["Eva"]], ["Pierre", ["Woodkendy"]], ["Zamor", ["Arthur"]], ["Jean Baptiste Lyssaint", ["Treecy"]]]},
-  {n:"4",lbl:"Aventuriers",p:8,x:436,y:322, familles:[["Alcé", ["Orlie"]], ["Cantave", ["Thiago"]], ["Ch.T", ["Bachir"]], ["Xavier", ["Raylee T.", "Mya T."]], ["Oscar Pierre", ["Sandro"]], ["Antoine", ["Miguel Jeffnico"]], ["Milorme", ["Mischaelle"]]]},
-  {n:"29",lbl:"Direction",p:8,x:140,y:366, familles:[["Eugene", ["Anne-Merline"]], ["Michel", ["Gabrielle"]], ["Sandaire", ["Bedgyne"]], ["Annilus", ["Nadine"]], ["Dessin", ["Thayna"]], ["Joseph", ["Lenz"]], ["Payen", ["Barbara"]], ["Toussaint", ["Aurélie Marla"]]]},
-  {n:"5",p:8,x:497,y:322, familles:[["Paterson", ["James"]], ["Petit Homme", ["Ecius", "Nahama (bébé)"]], ["Préval", ["Daphlie"]], ["Rosier", ["Johanne", "Keyj (bébé)"]], ["Séide", ["Dapheney"]], ["Sévère", ["Widlyne"]], ["Terasme", ["Kedna", "Emie (bébé)", "Eude (bébé)"]], ["Timeau", ["Roselaine"]]]},
+  {n:"4",lbl:"Direction Gala",p:8,x:436,y:322, familles:[["Eugene", ["Anne-Merline"]], ["Michel", ["Gabrielle"]], ["Sandaire", ["Bedgyne"]], ["Annilus", ["Nadine"]], ["Dessin", ["Thayna"]], ["Joseph", ["Lenz"]], ["Payen", ["Barbara"]], ["Toussaint", ["Aurélie Marla"]]]},
+  {n:"29",lbl:"Aventuriers",p:8,x:140,y:366, familles:[["Alcé", ["Orlie"]], ["Cantave", ["Thiago"]], ["Ch.T", ["Bachir"]], ["Xavier", ["Raylee T.", "Mya T."]], ["Oscar Pierre", ["Sandro"]], ["Antoine", ["Miguel Jeffnico"]], ["Milorme", ["Mischaelle"]]]},
+  {n:"5",lbl:"Direction (Club)",p:8,x:497,y:322, familles:[]},
   {n:"6",p:8,x:447,y:432, familles:[["Jean", ["Guinsbertt", "Jonel", "Rose Mikelina", "Anne-Merline", "Guilna Saint-Georges", "Woodensley", "Gabriella-Chloé Johlie (bébé)", "Hanne Marla Johlie (bébé)"]], ["Antoine", ["Dalin", "Dieufonique", "Davinson (bébé)"]]]},
   {n:"7",p:8,x:500,y:432, familles:[["Germain", ["Missadelle", "Missole"]], ["Jorve", ["Karlens", "Olnide"]], ["Kersaint", ["Isabelle", "Marie-Andrée"]], ["Milord", ["Romais", "Yva", "Milyva Grace (bébé)", "Steeven (bébé)"]]]},
   {n:"8",p:8,x:552,y:430, familles:[["Pierre", ["Joana", "Magda", "Sintha", "Wendly", "Ronald", "Esther Maria", "Djenie-Flor (bébé)"]], ["Baptiste", ["Marie-Sandy", "Tyson"]]]},
@@ -130,7 +130,7 @@ const TABLES = [
   {n:"23",p:8,x:465,y:755, familles:[["Jeanty", ["Josiana"]], ["Jeudy", ["Ronilde"]], ["Lincifort", ["Suzette"]], ["Loriston", ["Patric"]], ["Lyssaint", ["Betina"]], ["Michaud", ["Audrey B."]], ["Nazaire", ["Carline"]], ["Oscar", ["Lumose"]]]},
   {n:"24",p:8,x:560,y:748, familles:[["Toussaint", ["Lunise"]], ["Villier", ["Isabelle"]], ["Xavier", ["Jimmy"]], ["Yepjou Mely", ["Éric"]], ["Arboite", ["Samsara"]], ["Bourjolly", ["Bethanie"]], ["Narcisse", ["Keren"]], ["Prévilon", ["Roodlay Harton"]]]},
   {n:"25",p:8,x:470,y:838, familles:[["Racine", ["Marie-Michèle"]], ["Delmas", ["Gilnor"]], ["Duperier", ["Michaelle"]]]},
-  {n:"26",p:8,x:568,y:825, familles:[]}
+  {n:"26",p:8,x:568,y:825, familles:[["Paterson", ["James"]], ["Petit Homme", ["Ecius", "Nahama (bébé)"]], ["Préval", ["Daphlie"]], ["Rosier", ["Johanne", "Keyj (bébé)"]], ["Séide", ["Dapheney"]], ["Sévère", ["Widlyne"]], ["Terasme", ["Kedna", "Emie (bébé)", "Eude (bébé)"]], ["Timeau", ["Roselaine"]]]}
 ];
 /* Personnes pas encore placées : on leur dit de passer à l'accueil */
 const A_PLACER = [["Jean Baptiste Lyssaint", ["Bley (bébé)"]], ["Oscar Pierre", ["Sael (bébé)", "Serby (bébé)"]], ["Ozama", ["Anseeska (bébé)"]], ["Philémy", ["Rosa (bébé)"]], ["Shaymar", ["Anne-Kerna (bébé)"]]];
