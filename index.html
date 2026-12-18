@@ -124,10 +124,10 @@ const TABLES = [
   {n:"20",p:8,x:138,y:918, familles:[["Antoine", ["Dalin", "Dieufonique"]], ["Jean Baptiste", ["Wenchel"]], ["Jean Baptiste Lyssaint", ["Bley (bébé)"]], ["Joseph", ["Edwensly", "Viviane"]], ["Lyssaint", ["Betina"]], ["Paul", ["Roselaura"]], ["St Jean", ["Méritèse"]]]},
   {n:"21",p:8,x:270,y:915, familles:[["Oscar", ["Lumose"]], ["Oscar Pierre", ["Sael (bébé)"]], ["Pierre", ["Sintha"]], ["Séide", ["Dapheney"]], ["Timeau", ["Roselaine"]], ["Jean", ["Jonel", "Gabriella-Chloé Johlie (bébé)"]], ["Jeanty", ["Josiana"]], ["Petit Homme", ["Ecius"]], ["Préval", ["Daphlie"]]]},
   {n:"22",p:8,x:368,y:895, familles:[["Breus", ["Merlande", "Charles"]], ["Coq", ["Michel"]], ["Fils-Aimé", ["Myriam", "Guirlène"]], ["Pierre", ["Djenie-Flor (bébé)", "Joana", "Magda", "Wendly"]]]},
-  {n:"23",p:8,x:465,y:755, familles:[["Bobo", ["Julienne"]], ["Bourjolly", ["Bethanie"]], ["Dessin", ["Veniel"]], ["Durosier", ["Edna"]], ["Exantus", ["Nahizard D.", "Ronald"]], ["Nazaire", ["Carline"]], ["Toussaint", ["Lunise"]]]},
+  {n:"23",p:8,x:465,y:755, familles:[["Bourjolly", ["Bethanie"]], ["Dessin", ["Veniel"]], ["Durosier", ["Edna"]], ["Exantus", ["Nahizard D.", "Ronald"]], ["Nazaire", ["Carline"]], ["Toussaint", ["Lunise"]], ["Fils-Aimé", ["Anna Kerlysse"]]]},
   {n:"24",p:8,x:560,y:748, familles:[["Félix", ["Wedgard"]], ["Florvil", ["Jocelyn"]], ["Geffrard", ["Alain P."]], ["Louis", ["Annaelle (bébé)", "Pierre-Martin", "Beatrice Lelievre"]], ["Orius", ["Azer"]], ["Racine", ["Marie-Michèle"]], ["Sévère", ["Widlyne"]]]},
   {n:"25",p:8,x:470,y:838, familles:[["Jeudy", ["Ronilde"]], ["Larose", ["Andrestère", "Dane Andryvika", "Yvrose"]], ["Poupas", ["Wagler", "Louna"]], ["Sanon", ["Élisé", "Johane"]]]},
-  {n:"26",p:8,x:568,y:825, familles:[["Ambroise", ["Estiven"]], ["Milord", ["Yva"]], ["Milord Ambroise", ["Milyva Grace (bébé)", "Steeven (bébé)"]], ["Fils-Aimé", ["Anna Kerlysse"]], ["Francillon", ["Sonise"]], ["Jean Charles", ["Jeanne Marie"]], ["Jean-Charles", ["Samantha"]], ["Paul", ["Evelyne", "Morene"]]]},
+  {n:"26",p:8,x:568,y:825, familles:[["Ambroise", ["Estiven"]], ["Milord", ["Yva"]], ["Milord Ambroise", ["Milyva Grace (bébé)", "Steeven (bébé)"]], ["Francillon", ["Sonise"]], ["Jean Charles", ["Jeanne Marie"]], ["Jean-Charles", ["Samantha"]], ["Paul", ["Evelyne", "Morene"]], ["Bobo", ["Julienne"]]]},
   {n:"27",lbl:"Explorateurs",p:10,x:222,y:380, familles:[["Orius", ["Hassler Shelden"]], ["Paul", ["Tyler Ducan"]], ["Pierre", ["Paul Joshua", "Paul Nigerson", "Esther Maria"]], ["Poupas", ["Ludensky", "Ludgyna"]], ["Sajous", ["Kensley"]], ["Sanon", ["Ruth Samy", "Nathanael"]]]},
   {n:"28",lbl:"Explorateurs",p:10,x:312,y:384, familles:[["Abelard", ["Christopher-Shawn"]], ["Adam", ["Michael"]], ["Alcé", ["Noémie"]], ["Antoine", ["Djefnelson"]], ["Avena", ["Adelina Elizabeth"]], ["Beauséjour", ["Bedaelle", "Djee-Kael"]], ["Bellamy", ["Kemuela Chanco"]], ["Bienvenue", ["Aaliyah", "Amaya"]]]},
   {n:"29",lbl:"Explorateurs",p:8,x:140,y:366, familles:[["Sylvestre", ["Keyhanna"]], ["Villier", ["Isabelle"]], ["Yepjou Mely", ["Éric"]], ["Francillon", ["Sam", "Sanaika"]]]}
@@ -137,124 +137,109 @@ const A_PLACER = [];
 /* =================== À MODIFIER : programme =================== */
 const PROGRAMME = [
 {
-"h": "Accueil",
+"h": "17 h 30",
 "t": "Cocktail de bienvenue",
-"d": "Service de bouchées."
-},
-{
-"h": "Accueil",
-"t": "Photobooth",
-"d": "Venez prendre vos photos en famille."
-},
-{
-"h": "Accueil",
-"t": "Signal à l'animatrice pour commencer",
 "d": ""
 },
 {
-"h": "Accueil",
-"t": "Préparation des défilés",
-"d": "Les Aventuriers et les Explorateurs se mettent en place."
-},
-{
-"h": "1",
+"h": "18 h 00",
 "t": "Mot de bienvenue",
 "d": "Animatrice."
 },
 {
-"h": "2",
+"h": "18 h 05",
 "t": "Défilé des Aventuriers",
 "d": "Sur la musique « Say Yes »."
 },
 {
-"h": "3",
+"h": "18 h 15",
 "t": "Défilé des Explorateurs",
 "d": "Classes Ami, Compagnon et Éclaireur, sur la musique « Walking »."
 },
 {
-"h": "4",
+"h": "18 h 20",
 "t": "Défilé des Explorateurs",
 "d": "Classes Pionnier, Voyageur et Guide, sur la musique « Blessing, Blessing »."
 },
 {
-"h": "5",
-"t": "Hommage des directrices aux Aventuriers et aux Explorateurs",
-"d": "Suivi de la prière d'ouverture par Mario Darius."
+"h": "18 h 30",
+"t": "Hommage aux Aventuriers et aux Explorateurs",
+"d": "Suivi de la prière d'ouverture par frère Mario Darius."
 },
 {
-"h": "6",
+"h": "18 h 40",
 "t": "Louange",
-"d": "Keren, Samsara et Bedgine, accompagnées par Harton."
+"d": "Keren, Audrey, Samantha, Samsara et Bedgine, accompagnées par Harton, Drix, Max et Vallery."
 },
 {
-"h": "7",
-"t": "Danse de Dan",
+"h": "19 h 00",
+"t": "Danse : Dane & co",
 "d": "Chorégraphie."
 },
 {
-"h": "8",
+"h": "19 h 05",
 "t": "Piécette des Aventuriers",
 "d": "« Foi et exploits de la veuve »."
 },
 {
-"h": "9",
-"t": "Chant",
-"d": "Noémie : « La croix seule me suffit »."
-},
-{
-"h": "10",
-"t": "Danse du groupe Granmoun an Aksyon",
-"d": "« Panama m tonbe ». Chorégraphe : Samsara Arboite."
-},
-{
-"h": "11",
+"h": "19 h 15",
 "t": "Chant",
 "d": "Kerry-Ann : « L'Oiseau et l'Enfant »."
 },
 {
-"h": "12",
-"t": "Premier service",
-"d": "Amuse-gueules (fruits, pâtés, etc.)."
+"h": "19 h 20",
+"t": "Service du traiteur et repas",
+"d": ""
 },
 {
-"h": "13",
+"h": "20 h 15",
 "t": "Chant",
-"d": "Orly et Mia : « Aimez-vous comme je vous ai aimés »."
+"d": "Orly et Mia : « Aimez-vous comme je vous ai aimé »."
 },
 {
-"h": "14",
+"h": "20 h 20",
+"t": "Danse du groupe Granmoun an Aksyon",
+"d": "Musique : « The Power of Love ». Chorégraphe : Samsara Arboite."
+},
+{
+"h": "20 h 25",
+"t": "Chant",
+"d": "Noémie : « La croix seule me suffit »."
+},
+{
+"h": "20 h 30",
 "t": "Piécette des Explorateurs",
 "d": "Classes Ami, Compagnon et Éclaireur : « Foi et exploits de la reine Esther »."
 },
 {
-"h": "15",
+"h": "20 h 40",
 "t": "Danse des jeunes",
 "d": "Chorégraphe : Keren."
 },
 {
-"h": "16",
+"h": "20 h 45",
 "t": "Piécette des Explorateurs",
 "d": "Classes Pionnier, Voyageur et Guide : « Foi et exploits de Moïse »."
 },
 {
-"h": "17",
+"h": "20 h 55",
 "t": "Remerciements et cadeaux",
 "d": "Les directrices."
 },
 {
-"h": "18",
+"h": "21 h 15",
 "t": "Prière finale",
 "d": ""
 },
 {
-"h": "19",
+"h": "21 h 20",
 "t": "Danse du groupe Granmoun an Aksyon",
-"d": "Sur la musique « Akaikoo ». Chorégraphe : Samsara Arboite."
+"d": "Musique : « A.K.i.k.O. ». Chorégraphe : Samsara Arboite."
 },
 {
-"h": "20",
+"h": "21 h 25",
 "t": "Musique et danse libre",
-"d": "Place à la célébration !"
+"d": ""
 }
 ];
 /* ============================================================== */
